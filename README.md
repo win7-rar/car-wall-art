@@ -11,6 +11,8 @@ All of the components were custom and carefully designed entirely by me, each ma
 
 Unlike traditional BMWs however, this build does not blind one's eyes by being in front of it, but rather offers a twilight-like illumination to the room, more like a night lamp.
 
+Interested in building it? Check out my Instructable : 
+
 
 Printing information:
   1. All the parts were printed and tested on my Ender 3 V3 SE
